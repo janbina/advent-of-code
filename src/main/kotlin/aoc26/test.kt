@@ -7,6 +7,7 @@ fun main() {
     val expectedResults = mapOf(
         1 to (60660620L to 506810304L),
         2 to (3660L to 6067L),
+        3 to (371L to 1907L),
     )
 
     println("Running tests")

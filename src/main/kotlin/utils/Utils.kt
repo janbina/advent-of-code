@@ -123,7 +123,7 @@ inline fun <reified T> Array<Array<T>>.deepCopy(): Array<Array<T>> {
 fun <T> Array<Array<T>>.positions() = sequence {
     val arr = this@positions
     for (y in arr.indices) {
-        for (x in arr.first().indices) {
+        for (x in arr[y].indices) {
             yield(Point2D(x, y))
         }
     }
